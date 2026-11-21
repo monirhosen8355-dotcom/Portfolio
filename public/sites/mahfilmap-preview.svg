@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="2100" viewBox="0 0 1400 2100">
+  <rect width="1400" height="2100" fill="#f6f7f8"/>
+  <rect width="1400" height="108" fill="#fff"/>
+  <circle cx="94" cy="54" r="24" fill="#2b5b79"/>
+  <path d="M94 37c-10 0-18 8-18 18 0 13 18 31 18 31s18-18 18-31c0-10-8-18-18-18zm0 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14z" fill="#fff"/>
+  <text x="132" y="63" fill="#173246" font-family="Arial,sans-serif" font-size="30" font-weight="700">Mahfil Map</text>
+  <text x="890" y="62" fill="#425b6b" font-family="Arial,sans-serif" font-size="17">Explore</text>
+  <text x="1000" y="62" fill="#425b6b" font-family="Arial,sans-serif" font-size="17">About</text>
+  <text x="1092" y="62" fill="#425b6b" font-family="Arial,sans-serif" font-size="17">Contact</text>
+  <rect x="1200" y="28" width="136" height="52" rx="26" fill="#285a78"/>
+  <text x="1233" y="61" fill="#fff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Get started</text>
+  <rect x="64" y="160" width="1272" height="540" rx="24" fill="#e2edf2"/>
+  <text x="118" y="282" fill="#2d667d" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">FIND YOUR WAY</text>
+  <text x="112" y="370" fill="#173246" font-family="Arial,sans-serif" font-size="58" font-weight="700">Discover places</text>
+  <text x="112" y="440" fill="#173246" font-family="Arial,sans-serif" font-size="58" font-weight="700">that bring people together.</text>
+  <text x="118" y="500" fill="#536e7c" font-family="Arial,sans-serif" font-size="21">Explore a map made for finding meaningful local destinations.</text>
+  <rect x="118" y="548" width="460" height="62" rx="31" fill="#fff"/>
+  <circle cx="152" cy="579" r="10" fill="none" stroke="#718792" stroke-width="2"/>
+  <path d="m160 587 9 9" stroke="#718792" stroke-width="2"/>
+  <text x="188" y="586" fill="#82929a" font-family="Arial,sans-serif" font-size="18">Search a location</text>
+  <rect x="845" y="212" width="422" height="414" rx="20" fill="#c8dce2"/>
+  <path d="M845 290h422M845 374h422M845 458h422M845 542h422M920 212v414M1004 212v414M1088 212v414M1172 212v414" stroke="#afc7cf" stroke-width="2"/>
+  <path d="M868 578 966 482l84 29 86-135 110-72" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+  <path d="M868 578 966 482l84 29 86-135 110-72" fill="none" stroke="#83a9b5" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#2b6682">
+    <circle cx="966" cy="482" r="13"/>
+    <circle cx="1050" cy="511" r="13"/>
+    <circle cx="1136" cy="376" r="13"/>
+    <circle cx="1246" cy="304" r="13"/>
+  </g>
+  <text x="88" y="788" fill="#173246" font-family="Arial,sans-serif" font-size="32" font-weight="700">Explore the map</text>
+  <text x="88" y="834" fill="#637985" font-family="Arial,sans-serif" font-size="18">A simple way to browse places and local highlights.</text>
+  <rect x="64" y="884" width="1272" height="548" rx="20" fill="#e8eef0"/>
+  <path d="M64 1018h1272M64 1152h1272M64 1286h1272M250 884v548M436 884v548M622 884v548M808 884v548M994 884v548M1180 884v548" stroke="#d7e1e4" stroke-width="2"/>
+  <path d="M100 1385c176-82 210-242 364-250s201 152 355 78 181-221 408-230" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M100 1385c176-82 210-242 364-250s201 152 355 78 181-221 408-230" fill="none" stroke="#a9c2c9" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#2b6682">
+    <circle cx="464" cy="1135" r="18"/>
+    <circle cx="819" cy="1213" r="18"/>
+    <circle cx="1227" cy="983" r="18"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="464" cy="1135" r="6"/>
+    <circle cx="819" cy="1213" r="6"/>
+    <circle cx="1227" cy="983" r="6"/>
+  </g>
+  <text x="88" y="1512" fill="#173246" font-family="Arial,sans-serif" font-size="32" font-weight="700">Places to discover</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="64" y="1560" width="394" height="350" rx="16" fill="#fff"/>
+    <rect x="64" y="1560" width="394" height="220" rx="16" fill="#d9e7e9"/>
+    <circle cx="260" cy="1670" r="52" fill="#8bb0b7"/>
+    <text x="90" y="1830" fill="#173246" font-size="20" font-weight="700">Nearby highlights</text>
+    <text x="90" y="1868" fill="#6a7f88" font-size="16">Browse places around the map</text>
+    <rect x="503" y="1560" width="394" height="350" rx="16" fill="#fff"/>
+    <rect x="503" y="1560" width="394" height="220" rx="16" fill="#e6e2d7"/>
+    <path d="M600 1727 666 1615h64l68 112z" fill="#b7a982"/>
+    <text x="529" y="1830" fill="#173246" font-size="20" font-weight="700">Local destinations</text>
+    <text x="529" y="1868" fill="#6a7f88" font-size="16">Find a place to visit</text>
+    <rect x="942" y="1560" width="394" height="350" rx="16" fill="#fff"/>
+    <rect x="942" y="1560" width="394" height="220" rx="16" fill="#dce5dc"/>
+    <path d="M1025 1718q108-164 218 0" fill="none" stroke="#7d9a83" stroke-width="20" stroke-linecap="round"/>
+    <text x="968" y="1830" fill="#173246" font-size="20" font-weight="700">Community spaces</text>
+    <text x="968" y="1868" fill="#6a7f88" font-size="16">Explore the wider area</text>
+  </g>
+</svg>

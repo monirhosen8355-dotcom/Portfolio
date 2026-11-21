@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#10120f"/>
+  <g fill="none" stroke="#E8A33D" stroke-opacity=".45"><circle cx="850" cy="290" r="220"/><circle cx="850" cy="290" r="150"/></g>
+  <g fill="none" stroke="#F3E9DC" stroke-opacity=".12"><path d="M0 200h1200M0 400h1200M0 600h1200M300 0v800M600 0v800M900 0v800"/></g>
+  <rect x="180" y="180" width="440" height="440" fill="#171a13" stroke="#E8A33D" stroke-width="2"/>
+  <text x="220" y="250" fill="#E8A33D" font-family="Merriweather, Georgia, serif" font-size="30">CONTENT SYSTEM</text>
+  <text x="220" y="330" fill="#F3E9DC" font-family="Merriweather, Georgia, serif" font-size="74" font-weight="700">CREATE</text>
+  <text x="220" y="410" fill="#F3E9DC" font-family="Merriweather, Georgia, serif" font-size="74" font-weight="700">REFINE</text>
+  <text x="220" y="490" fill="#F3E9DC" font-family="Merriweather, Georgia, serif" font-size="74" font-weight="700">RELEASE</text>
+</svg>

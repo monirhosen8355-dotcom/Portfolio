@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#0E0B09"/>
+  <g fill="none" stroke="#F3E9DC" stroke-opacity=".11"><path d="M0 160h1200M0 320h1200M0 480h1200M0 640h1200M240 0v800M480 0v800M720 0v800M960 0v800"/></g>
+  <path d="M120 610 260 520 380 560 500 360 620 430 760 230 880 300 1080 140" fill="none" stroke="#E8A33D" stroke-width="10"/>
+  <path d="M120 660 260 590 380 620 500 490 620 530 760 390 880 430 1080 280" fill="none" stroke="#C8662B" stroke-width="5"/>
+  <text x="70" y="90" fill="#E8A33D" font-family="Merriweather, Georgia, serif" font-size="28">MARKET / RESEARCH</text>
+</svg>

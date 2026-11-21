@@ -1,0 +1,167 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+publish_mode: editorial_workflow
+
+collections:
+  - name: "global"
+    label: "Global"
+    files:
+      - name: "seo"
+        label: "SEO and social details"
+        file: "content/seo.json"
+        fields:
+          - { name: "title", label: "English / site title", widget: "string" }
+          - { name: "description", label: "Description", widget: "text" }
+          - { name: "ogImage", label: "Open Graph image", widget: "image" }
+          - { name: "keywords", label: "Keywords", widget: "list" }
+      - name: "hero"
+        label: "Hero"
+        file: "content/hero.json"
+        fields:
+          - { name: "name", label: "Name", widget: "string" }
+          - { name: "tagline", label: "Tagline", widget: "text" }
+          - { name: "portrait", label: "Portrait PNG", widget: "image" }
+          - { name: "roles", label: "Roles", widget: "list" }
+      - name: "about"
+        label: "About"
+        file: "content/about.json"
+        fields:
+          - { name: "heading", label: "Heading", widget: "string" }
+          - { name: "bio", label: "English bio", widget: "list", field: { name: "line", label: "Line", widget: "text" } }
+          - name: "metrics"
+            label: "Counters"
+            widget: "list"
+            fields:
+              - { name: "value", label: "Value", widget: "number", value_type: "int" }
+              - { name: "suffix", label: "Suffix", widget: "string" }
+              - { name: "label", label: "Label", widget: "string" }
+      - name: "social"
+        label: "Social links"
+        file: "content/social.json"
+        fields:
+          - name: "links"
+            label: "Links"
+            widget: "list"
+            fields:
+              - { name: "name", label: "Name", widget: "string" }
+              - { name: "label", label: "Label", widget: "string" }
+              - { name: "href", label: "URL", widget: "string" }
+
+  - name: "services"
+    label: "Services"
+    files:
+      - name: "content"
+        label: "Content & Editing"
+        file: "content/services/editing.json"
+        fields:
+          - { name: "title", label: "Title", widget: "string" }
+          - name: "items"
+            label: "Service groups"
+            widget: "list"
+            fields:
+              - { name: "title", label: "Title", widget: "string" }
+              - { name: "services", label: "Services", widget: "list" }
+      - name: "commerce"
+        label: "Commerce"
+        file: "content/services/ecommerce.json"
+        fields:
+          - { name: "title", label: "Title", widget: "string" }
+          - name: "cards"
+            label: "Cards"
+            widget: "list"
+            fields:
+              - { name: "title", label: "Title", widget: "string" }
+              - { name: "detail", label: "Detail", widget: "text" }
+      - name: "admin"
+        label: "Admin & Support"
+        file: "content/services/admin.json"
+        fields:
+          - { name: "title", label: "Title", widget: "string" }
+          - name: "items"
+            label: "Services"
+            widget: "list"
+            fields:
+              - { name: "title", label: "Title", widget: "string" }
+              - { name: "detail", label: "Detail", widget: "text" }
+      - name: "tech"
+        label: "Technology & Development"
+        file: "content/services/tech.json"
+        fields:
+          - { name: "title", label: "Title", widget: "string" }
+          - { name: "tags", label: "Technologies", widget: "list" }
+      - name: "writing"
+        label: "Writing"
+        file: "content/services/writing.json"
+        fields:
+          - { name: "title", label: "Title", widget: "string" }
+          - { name: "items", label: "Services", widget: "list" }
+      - name: "other"
+        label: "Other"
+        file: "content/services/other.json"
+        fields:
+          - { name: "title", label: "Title", widget: "string" }
+          - name: "cards"
+            label: "Cards"
+            widget: "list"
+            fields:
+              - { name: "title", label: "Title", widget: "string" }
+              - { name: "detail", label: "Detail", widget: "text" }
+
+  - name: "crypto"
+    label: "Crypto platforms"
+    files:
+      - name: "crypto"
+        label: "Crypto data"
+        file: "content/crypto.json"
+        fields:
+          - { name: "headline", label: "Headline", widget: "string" }
+          - { name: "intro", label: "Intro", widget: "text" }
+          - { name: "experience", label: "Experience", widget: "string" }
+          - name: "platforms"
+            label: "Platforms"
+            widget: "list"
+            fields:
+              - { name: "name", label: "Name", widget: "string" }
+              - { name: "slug", label: "Slug", widget: "string" }
+              - name: "category"
+                label: "Category"
+                widget: "select"
+                options: ["Exchange", "DEX", "Wallet", "Tools"]
+              - { name: "logo", label: "Logo SVG", widget: "image" }
+              - { name: "link", label: "Official / profile link", widget: "string" }
+
+  - name: "work"
+    label: "Projects & testimonials"
+    files:
+      - name: "projects"
+        label: "Projects"
+        file: "content/projects.json"
+        fields:
+          - name: "items"
+            label: "Projects"
+            widget: "list"
+            fields:
+              - { name: "title", label: "Title", widget: "string" }
+              - { name: "category", label: "Category", widget: "string" }
+              - { name: "year", label: "Year", widget: "string" }
+              - { name: "summary", label: "Summary", widget: "text" }
+              - { name: "image", label: "Project image", widget: "image" }
+              - { name: "video", label: "Optional video", widget: "file", required: false }
+              - { name: "link", label: "Link", widget: "string" }
+      - name: "testimonials"
+        label: "Testimonials"
+        file: "content/testimonials.json"
+        fields:
+          - name: "items"
+            label: "Testimonials"
+            widget: "list"
+            fields:
+              - { name: "quote", label: "Quote", widget: "text" }
+              - { name: "name", label: "Name", widget: "string" }
+              - { name: "role", label: "Role", widget: "string" }

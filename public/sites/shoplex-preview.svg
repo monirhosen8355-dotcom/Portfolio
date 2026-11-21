@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="2100" viewBox="0 0 1400 2100">
+  <rect width="1400" height="2100" fill="#f3f4f1"/>
+  <rect width="1400" height="112" fill="#fff"/>
+  <text x="92" y="70" fill="#16201b" font-family="Arial,sans-serif" font-size="42" font-weight="700">shoplex</text>
+  <rect x="370" y="31" width="560" height="48" rx="24" fill="#f2f3ef"/>
+  <text x="405" y="62" fill="#7b827d" font-family="Arial,sans-serif" font-size="18">Search the store</text>
+  <text x="1130" y="63" fill="#303832" font-family="Arial,sans-serif" font-size="17">Account</text>
+  <text x="1250" y="63" fill="#303832" font-family="Arial,sans-serif" font-size="17">Bag</text>
+  <rect y="112" width="1400" height="52" fill="#fff"/>
+  <text x="92" y="146" fill="#536058" font-family="Arial,sans-serif" font-size="16">New arrivals</text>
+  <text x="250" y="146" fill="#536058" font-family="Arial,sans-serif" font-size="16">Home</text>
+  <text x="360" y="146" fill="#536058" font-family="Arial,sans-serif" font-size="16">Lifestyle</text>
+  <text x="505" y="146" fill="#536058" font-family="Arial,sans-serif" font-size="16">Accessories</text>
+  <rect x="64" y="206" width="1272" height="490" rx="22" fill="#dce8df"/>
+  <text x="116" y="340" fill="#183529" font-family="Arial,sans-serif" font-size="19" letter-spacing="3">THE EVERYDAY EDIT</text>
+  <text x="112" y="423" fill="#183529" font-family="Arial,sans-serif" font-size="64" font-weight="700">Find something</text>
+  <text x="112" y="497" fill="#183529" font-family="Arial,sans-serif" font-size="64" font-weight="700">you'll love.</text>
+  <text x="116" y="552" fill="#4d6255" font-family="Arial,sans-serif" font-size="22">Thoughtful picks for home, work, and everywhere.</text>
+  <rect x="116" y="598" width="170" height="54" rx="27" fill="#183529"/>
+  <text x="151" y="632" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Shop the edit</text>
+  <circle cx="1030" cy="447" r="152" fill="#bac9bc"/>
+  <rect x="899" y="336" width="260" height="222" rx="24" fill="#c78954"/>
+  <rect x="950" y="372" width="158" height="150" rx="14" fill="#e9c9a7"/>
+  <rect x="64" y="758" width="1272" height="2" fill="#d8ddd8"/>
+  <text x="80" y="830" fill="#1e2822" font-family="Arial,sans-serif" font-size="31" font-weight="700">Featured finds</text>
+  <text x="1195" y="830" fill="#526158" font-family="Arial,sans-serif" font-size="17">View all →</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="64" y="876" width="300" height="342" rx="12" fill="#fff"/>
+    <rect x="64" y="876" width="300" height="258" rx="12" fill="#e4ddd2"/>
+    <circle cx="214" cy="1000" r="78" fill="#bd8f68"/>
+    <text x="86" y="1172" fill="#1e2822" font-size="18" font-weight="700">Everyday carry</text>
+    <text x="86" y="1200" fill="#667168" font-size="16">$24.00</text>
+    <rect x="384" y="876" width="300" height="342" rx="12" fill="#fff"/>
+    <rect x="384" y="876" width="300" height="258" rx="12" fill="#d7e0da"/>
+    <rect x="475" y="925" width="118" height="158" rx="12" fill="#718a77"/>
+    <text x="406" y="1172" fill="#1e2822" font-size="18" font-weight="700">Home essentials</text>
+    <text x="406" y="1200" fill="#667168" font-size="16">$38.00</text>
+    <rect x="704" y="876" width="300" height="342" rx="12" fill="#fff"/>
+    <rect x="704" y="876" width="300" height="258" rx="12" fill="#e9ddcf"/>
+    <path d="M804 1078 845 930h96l42 148z" fill="#c99457"/>
+    <text x="726" y="1172" fill="#1e2822" font-size="18" font-weight="700">Weekend style</text>
+    <text x="726" y="1200" fill="#667168" font-size="16">$42.00</text>
+    <rect x="1024" y="876" width="312" height="342" rx="12" fill="#fff"/>
+    <rect x="1024" y="876" width="312" height="258" rx="12" fill="#dedee7"/>
+    <rect x="1112" y="945" width="136" height="136" rx="68" fill="#71758f"/>
+    <text x="1046" y="1172" fill="#1e2822" font-size="18" font-weight="700">Small upgrades</text>
+    <text x="1046" y="1200" fill="#667168" font-size="16">$19.00</text>
+  </g>
+  <rect y="1290" width="1400" height="310" fill="#1b3428"/>
+  <text x="92" y="1392" fill="#b9d1c0" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">MADE FOR YOUR EVERYDAY</text>
+  <text x="92" y="1474" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700">Good finds. Clear choices.</text>
+  <text x="92" y="1526" fill="#d5e0d7" font-family="Arial,sans-serif" font-size="21">A thoughtful way to discover your next favorite thing.</text>
+  <rect x="64" y="1650" width="1272" height="2" fill="#d8ddd8"/>
+  <text x="80" y="1730" fill="#1e2822" font-family="Arial,sans-serif" font-size="31" font-weight="700">More to explore</text>
+  <g fill="#e5e8e3">
+    <rect x="64" y="1772" width="394" height="252" rx="16"/>
+    <rect x="503" y="1772" width="394" height="252" rx="16"/>
+    <rect x="942" y="1772" width="394" height="252" rx="16"/>
+  </g>
+  <g fill="#34443a" font-family="Arial,sans-serif" font-size="21" font-weight="700">
+    <text x="96" y="1908">For home</text>
+    <text x="535" y="1908">For your routine</text>
+    <text x="974" y="1908">For the little things</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "links": [
+    { "name": "WhatsApp", "label": "WhatsApp", "href": "https://wa.me/8800000000000" },
+    { "name": "Telegram", "label": "Telegram", "href": "https://t.me/mdmonirhosen" },
+    { "name": "Facebook", "label": "Facebook", "href": "https://facebook.com/" },
+    { "name": "YouTube", "label": "YouTube", "href": "https://youtube.com/" },
+    { "name": "Instagram", "label": "Instagram", "href": "https://instagram.com/" },
+    { "name": "LinkedIn", "label": "LinkedIn", "href": "https://linkedin.com/" },
+    { "name": "Email", "label": "Email", "href": "mailto:hello@mdmonirhosen.com" }
+  ]
+}
