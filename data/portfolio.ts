@@ -1,0 +1,42 @@
+export const portfolioHoldings = [
+  {
+    symbol: "BTC",
+    name: "Bitcoin",
+    referencePrice: 46512.45,
+    quantity: 0.00214996,
+    quantityLabel: "0.00214996 BTC",
+    live: true,
+  },
+  {
+    symbol: "NVDA",
+    name: "NVIDIA",
+    referencePrice: 127.53,
+    quantity: 0.784129,
+    quantityLabel: "0.784129 shares",
+    live: true,
+  },
+  {
+    symbol: "GOOGL",
+    name: "Alphabet",
+    referencePrice: 271.98,
+    quantity: 0.367674,
+    quantityLabel: "0.367674 shares",
+    live: true,
+  },
+  {
+    symbol: "TSLA",
+    name: "Tesla",
+    referencePrice: 349.7,
+    quantity: 0.285959,
+    quantityLabel: "0.285959 shares",
+    live: true,
+  },
+  {
+    symbol: "SPCX",
+    name: "SpaceX",
+    referencePrice: 141.47,
+    quantity: 0.706864,
+    quantityLabel: "0.706864 shares",
+    live: false,
+  },
+] as const;

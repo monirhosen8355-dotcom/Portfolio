@@ -122,18 +122,18 @@ export const images = {
   },
   websites: {
     shoplex: image(
-      "/sites/shoplex-preview.svg",
+      "/websites/shoplex.png",
       1400,
       2100,
       "Shoplex website screenshot",
-      "Full-page storefront preview; keep the tall 2:3 aspect ratio.",
+      "Add the Shoplex screenshot at public/websites/shoplex.png.",
     ),
     mahfilMap: image(
-      "/sites/mahfilmap-preview.svg",
+      "/websites/mahfilmap.png",
       1400,
       2100,
       "Mahfil Map website screenshot",
-      "Full-page website preview; keep the tall 2:3 aspect ratio.",
+      "Add the Mahfil Map screenshot at public/websites/mahfilmap.png.",
     ),
   },
   projects: {

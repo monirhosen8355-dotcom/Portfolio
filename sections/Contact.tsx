@@ -3,6 +3,7 @@
 import { useLayoutEffect, useRef, useState, type FormEvent } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { Briefcase, Mail, MessageSquare, User } from "lucide-react";
 import { contactData } from "@/data/sections/contact";
 import { socialData } from "@/data/social";
 import { SocialIcon, SocialLinks } from "@/components/SocialLinks";
@@ -12,7 +13,6 @@ type ContactSubmission = {
   name: string;
   email: string;
   service: string;
-  budget: string;
   message: string;
 };
 
@@ -73,7 +73,6 @@ export function Contact() {
     const name = String(formData.get("name") ?? "").trim();
     const email = String(formData.get("email") ?? "").trim();
     const service = String(formData.get("service") ?? "").trim();
-    const budget = String(formData.get("budget") ?? "").trim();
     const message = String(formData.get("message") ?? "").trim();
 
     const nextErrors: FormErrors = {};
@@ -84,7 +83,7 @@ export function Contact() {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return null;
 
-    return { name, email, service, budget, message };
+    return { name, email, service, message };
   };
 
   const submit = async (event: FormEvent<HTMLFormElement>) => {
@@ -121,7 +120,6 @@ export function Contact() {
       `${contactData.fields.name}: ${submission.name}`,
       `${contactData.fields.email}: ${submission.email}`,
       `${contactData.fields.service}: ${submission.service}`,
-      `${contactData.fields.budget}: ${submission.budget || contactData.budgets[0]}`,
       "",
       `${contactData.fields.message}:`,
       submission.message,
@@ -155,40 +153,44 @@ export function Contact() {
             >
               <div className="contact-field contact-field-name">
                 <label htmlFor="contact-name">{contactData.fields.name}</label>
-                <input id="contact-name" name="name" type="text" autoComplete="name" required aria-invalid={Boolean(errors.name)} aria-describedby={errors.name ? "contact-name-error" : undefined} />
+                <div className="contact-control">
+                  <User className="contact-field-icon" size={18} aria-hidden="true" />
+                  <input id="contact-name" name="name" type="text" autoComplete="name" required aria-invalid={Boolean(errors.name)} aria-describedby={errors.name ? "contact-name-error" : undefined} />
+                </div>
                 {errors.name && <span className="contact-error" id="contact-name-error" role="alert">{errors.name}</span>}
               </div>
               <div className="contact-field contact-field-email">
                 <label htmlFor="contact-email">{contactData.fields.email}</label>
-                <input id="contact-email" name="email" type="email" autoComplete="email" required aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? "contact-email-error" : undefined} />
+                <div className="contact-control">
+                  <Mail className="contact-field-icon" size={18} aria-hidden="true" />
+                  <input id="contact-email" name="email" type="email" autoComplete="email" required aria-invalid={Boolean(errors.email)} aria-describedby={errors.email ? "contact-email-error" : undefined} />
+                </div>
                 {errors.email && <span className="contact-error" id="contact-email-error" role="alert">{errors.email}</span>}
               </div>
-              <div className="contact-field">
+              <div className="contact-field contact-field-service">
                 <label htmlFor="contact-service">{contactData.fields.service}</label>
-                <select id="contact-service" name="service" defaultValue="" required aria-invalid={Boolean(errors.service)} aria-describedby={errors.service ? "contact-service-error" : undefined}>
-                  <option value="" disabled>{contactData.servicePlaceholder}</option>
-                  {contactData.services.map((service) => (
-                    <option value={service} key={service}>{service}</option>
-                  ))}
-                </select>
+                <div className="contact-control">
+                  <Briefcase className="contact-field-icon" size={18} aria-hidden="true" />
+                  <select id="contact-service" name="service" defaultValue="" required aria-invalid={Boolean(errors.service)} aria-describedby={errors.service ? "contact-service-error" : undefined}>
+                    <option value="" disabled>{contactData.servicePlaceholder}</option>
+                    {contactData.services.map((service) => (
+                      <option value={service} key={service}>{service}</option>
+                    ))}
+                  </select>
+                </div>
                 {errors.service && <span className="contact-error" id="contact-service-error" role="alert">{errors.service}</span>}
-              </div>
-              <div className="contact-field">
-                <label htmlFor="contact-budget">{contactData.fields.budget}</label>
-                <select id="contact-budget" name="budget" defaultValue={contactData.budgets[0]}>
-                  {contactData.budgets.map((budget) => (
-                    <option value={budget} key={budget}>{budget}</option>
-                  ))}
-                </select>
               </div>
               <div className="contact-field contact-field-message">
                 <label htmlFor="contact-message">{contactData.fields.message}</label>
-                <textarea id="contact-message" name="message" rows={5} required aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? "contact-message-error" : undefined} />
+                <div className="contact-control contact-control-message">
+                  <MessageSquare className="contact-field-icon" size={18} aria-hidden="true" />
+                  <textarea id="contact-message" name="message" rows={5} required aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? "contact-message-error" : undefined} />
+                </div>
                 {errors.message && <span className="contact-error" id="contact-message-error" role="alert">{errors.message}</span>}
               </div>
               {errorMessage && <p className="contact-api-error" role="alert">{errorMessage}</p>}
               <div className="contact-actions">
-                <button className="contact-submit" type="submit" disabled={sending} data-magnetic>
+                <button className="contact-submit" type="submit" disabled={sending}>
                   <span>{sending ? contactData.sending : contactData.submit}</span>
                   <svg viewBox="0 0 20 20" aria-hidden="true">
                     <path d="M3 10h13M11 5l5 5-5 5" />
@@ -215,7 +217,7 @@ export function Contact() {
               </span>
               <h3>{contactData.successTitle}</h3>
               <p>{contactData.successCopy}</p>
-              <button type="button" onClick={() => setSuccess(false)} data-magnetic>
+              <button type="button" onClick={() => setSuccess(false)}>
                 {contactData.reset}
               </button>
             </div>

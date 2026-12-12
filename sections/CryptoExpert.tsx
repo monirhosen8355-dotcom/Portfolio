@@ -11,10 +11,73 @@ import {
   type CSSProperties,
 } from "react";
 import { cryptoData, cryptoPlatforms, type CryptoCategory, type CryptoPlatform } from "@/data/crypto";
+import { images } from "@/data/images";
+import {
+  siAmd,
+  siApple,
+  siCoinbase,
+  siGoogle,
+  siIntel,
+  siMastercard,
+  siMeta,
+  siNetflix,
+  siNike,
+  siNvidia,
+  siPaypal,
+  siSamsung,
+  siSpacex,
+  siSpotify,
+  siTesla,
+  siToyota,
+  siVisa,
+  type SimpleIcon,
+} from "simple-icons";
 
 type Filter = "All" | CryptoCategory;
 
 const filters: Filter[] = [...cryptoData.filters];
+
+const marketCompanies: { name: string; icon: SimpleIcon | null }[] = [
+  { name: "NVIDIA", icon: siNvidia },
+  { name: "Tesla", icon: siTesla },
+  { name: "Apple", icon: siApple },
+  { name: "Microsoft", icon: null },
+  { name: "Google", icon: siGoogle },
+  { name: "Amazon", icon: null },
+  { name: "Meta", icon: siMeta },
+  { name: "SpaceX", icon: siSpacex },
+  { name: "Netflix", icon: siNetflix },
+  { name: "AMD", icon: siAmd },
+  { name: "Intel", icon: siIntel },
+  { name: "Coinbase", icon: siCoinbase },
+  { name: "PayPal", icon: siPaypal },
+  { name: "Visa", icon: siVisa },
+  { name: "Mastercard", icon: siMastercard },
+  { name: "Samsung", icon: siSamsung },
+  { name: "Toyota", icon: siToyota },
+  { name: "Nike", icon: siNike },
+  { name: "Disney", icon: null },
+  { name: "Spotify", icon: siSpotify },
+];
+
+const marketLogoColors: Record<string, string> = {
+  NVIDIA: "#76B900",
+  Tesla: "#E31937",
+  Apple: "#FFFFFF",
+  Meta: "#0866FF",
+  SpaceX: "#FFFFFF",
+  Netflix: "#E50914",
+  AMD: "#ED1C24",
+  Intel: "#0071C5",
+  Coinbase: "#0052FF",
+  PayPal: "#009CDE",
+  Visa: "#4C6FFF",
+  Mastercard: "#F79E1B",
+  Samsung: "#5B7CFF",
+  Toyota: "#EB0A1E",
+  Nike: "#FFFFFF",
+  Spotify: "#1DB954",
+};
 
 function PlatformLogo({
   platform,
@@ -82,6 +145,8 @@ function PlatformLogo({
 export function CryptoExpert() {
   const sectionRef = useRef<HTMLElement>(null);
   const gridRef = useRef<HTMLDivElement>(null);
+  const featureRef = useRef<HTMLElement>(null);
+  const marketsRef = useRef<HTMLElement>(null);
   const animationRef = useRef<gsap.core.Timeline | null>(null);
   const filterTweenRef = useRef<gsap.core.Tween | null>(null);
   const hasEnteredViewportRef = useRef(false);
@@ -90,12 +155,49 @@ export function CryptoExpert() {
   const [filter, setFilter] = useState<Filter>("All");
   const [assembled, setAssembled] = useState(false);
 
+  useEffect(() => {
+    const revealTargets = [featureRef.current, marketsRef.current].filter(
+      (target): target is HTMLElement => target !== null,
+    );
+    if (revealTargets.length === 0) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      revealTargets.forEach((target) => {
+        target.dataset.visible = "true";
+      });
+      return;
+    }
+    if (!("IntersectionObserver" in window)) {
+      revealTargets.forEach((target) => {
+        target.dataset.visible = "true";
+      });
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        if (!(entry.target instanceof HTMLElement)) return;
+        const { target } = entry;
+        target.dataset.visible = "true";
+        observer.unobserve(target);
+      },
+      { threshold: 0.2 },
+    );
+    revealTargets.forEach((target) => observer.observe(target));
+    return () => observer.disconnect();
+  }, []);
+
+  const allPlatforms = [
+    ...cryptoPlatforms.filter((platform) => platform.slug === "binance"),
+    ...cryptoPlatforms.filter((platform) => platform.slug !== "binance"),
+  ];
   const visiblePlatforms =
     filter === "All"
-      ? cryptoPlatforms
+      ? allPlatforms
       : cryptoPlatforms.filter((platform) => platform.category === filter);
-  const rows: CryptoPlatform[][] = [[], [], []];
-  visiblePlatforms.forEach((platform, index) => rows[index % rows.length].push(platform));
+  const marqueePlatforms = visiblePlatforms.filter((_, index) => index % 3 !== 2);
+  const rows: CryptoPlatform[][] = [[], []];
+  marqueePlatforms.forEach((platform, index) => rows[index % rows.length].push(platform));
 
   const replayFormation = useCallback(() => {
     const grid = gridRef.current;
@@ -238,6 +340,30 @@ export function CryptoExpert() {
           <p className="crypto-intro">{cryptoData.intro}</p>
         </header>
 
+        <article className="crypto-binance-feature" ref={featureRef} data-visible="false">
+          <div className="crypto-binance-identity">
+            <span className="crypto-binance-logo-glow">
+              <Image
+                className="crypto-binance-logo"
+                src={images.cryptoLogos.binance.path}
+                alt="Binance logo"
+                width={images.cryptoLogos.binance.recommendedSize.width}
+                height={images.cryptoLogos.binance.recommendedSize.height}
+                sizes="72px"
+                unoptimized
+              />
+            </span>
+            <div className="crypto-binance-title">
+              <span className="crypto-binance-featured">Featured Platform</span>
+              <h3>Binance Part-Time Work</h3>
+            </div>
+          </div>
+          <p className="crypto-binance-experience">3+ Years Experience</p>
+          <p className="crypto-binance-description">
+            Hands-on experience with trading, wallets and the Binance platform.
+          </p>
+        </article>
+
         <div className="crypto-library">
           <div className="crypto-library-toolbar">
             <div className="crypto-filter-tabs" role="tablist" aria-label={cryptoData.filterLabel}>
@@ -307,6 +433,37 @@ export function CryptoExpert() {
             ))}
           </div>
         </div>
+
+        <section
+          className="crypto-markets-card"
+          ref={marketsRef}
+          data-visible="false"
+          aria-labelledby="crypto-markets-title"
+        >
+          <h3 id="crypto-markets-title">Markets I follow and trade</h3>
+          <div className="crypto-markets-grid">
+            {marketCompanies.map(({ name, icon }) => (
+              <div className="crypto-market-item" key={name}>
+                {icon ? (
+                  <svg
+                    className="crypto-market-logo"
+                    viewBox="0 0 24 24"
+                    role="img"
+                    aria-label={`${name} logo`}
+                    style={{ color: marketLogoColors[name] ?? `#${icon.hex}` }}
+                  >
+                    <path fill="currentColor" d={icon.path} />
+                  </svg>
+                ) : (
+                  <span className="crypto-market-name">{name}</span>
+                )}
+              </div>
+            ))}
+          </div>
+          <p className="crypto-markets-note">
+            Logos shown for identification only. Not affiliated with these companies. Not investment advice.
+          </p>
+        </section>
 
         <p className="crypto-risk">{cryptoData.risk}</p>
       </div>

@@ -13,7 +13,7 @@ function escapeHtml(value: string) {
 export async function POST(request: Request) {
   try {
     const body = await request.json();
-    const { name, email, service, budget, message } = body ?? {};
+    const { name, email, service, message } = body ?? {};
 
     if (
       typeof name !== "string" ||
@@ -29,7 +29,7 @@ export async function POST(request: Request) {
     }
 
     const apiKey = process.env.RESEND_API_KEY;
-    const to = socialData.email.address;
+    const to = process.env.CONTACT_TO_EMAIL || socialData.email.address;
     if (!apiKey) {
       return NextResponse.json(
         { error: contactData.notConfigured },
@@ -53,7 +53,6 @@ export async function POST(request: Request) {
           <p><strong>Name:</strong> ${escapeHtml(name)}</p>
           <p><strong>Email:</strong> ${escapeHtml(email)}</p>
           <p><strong>Service:</strong> ${escapeHtml(service)}</p>
-          <p><strong>Budget:</strong> ${escapeHtml(String(budget || "Let's discuss"))}</p>
           <p><strong>Message:</strong><br/>${escapeHtml(message).replace(/\n/g, "<br/>")}</p>
         `,
       }),

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { CustomCursor } from "@/components/CustomCursor";
 import { Lantern } from "@/components/Lantern";
 import { Navbar } from "@/components/Navbar";
 import { PageLoader } from "@/components/PageLoader";
@@ -69,7 +68,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <Lantern />
           <ThemeToggle />
           <ScrollProgress />
-          <CustomCursor />
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{

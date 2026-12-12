@@ -31,9 +31,10 @@ Set these variables in Vercel or `.env.local`:
 
 - `RESEND_API_KEY`
 - `RESEND_FROM_EMAIL` — a verified sender/domain in Resend
+- `CONTACT_TO_EMAIL` — recipient address; defaults to the email in `data/social.ts`
 - `NEXT_PUBLIC_SITE_URL` — the production domain, including `https://`
 
-Enquiries are sent to the address configured in `data/social.ts`.
+Enquiries are sent to `CONTACT_TO_EMAIL` when set, otherwise to the address configured in `data/social.ts`.
 
 With no API key, the form clearly reports that delivery is not configured. It does not simulate successful delivery.
 

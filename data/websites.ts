@@ -3,40 +3,37 @@ import type { ImageAsset } from "@/data/images";
 
 export type Website = {
   id: string;
+  number: string;
+  tag: string;
   title: string;
   description: string;
-  screenshot: ImageAsset | null;
-  url: string | null;
+  screenshot: ImageAsset;
+  url: string;
 };
 
 export const websitesData = {
   id: "websites",
   title: "Websites I built",
   intro: "A few projects, built to be useful and easy to use.",
-  previewFallbackHelp: "Preview coming soon.",
   visitLabel: "Visit site",
-  reservedLabel: "Reserved for a future build",
   items: [
     {
       id: "shoplex",
+      number: "01",
+      tag: "Online Store",
       title: "Shoplex",
       description: "A storefront focused on clear product discovery.",
       screenshot: images.websites.shoplex,
-      url: "https://shoplex.mahfilmap.online",
+      url: "https://shoplex.mahfilmap.online/",
     },
     {
       id: "mahfil-map",
+      number: "02",
+      tag: "Community Platform",
       title: "Mahfil Map",
       description: "A community platform for finding local events.",
       screenshot: images.websites.mahfilMap,
-      url: "https://mahfilmap.online",
-    },
-    {
-      id: "next-website",
-      title: "Your next website",
-      description: "Have a project in mind? Let's build it.",
-      screenshot: null,
-      url: null,
+      url: "https://mahfilmap.online/",
     },
   ] satisfies Website[],
 };

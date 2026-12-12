@@ -11,7 +11,6 @@ const Editing = dynamic(() => import("@/sections/Editing").then((module) => modu
 const Footer = dynamic(() => import("@/sections/Footer").then((module) => module.Footer), { ssr: false });
 const CryptoExpert = dynamic(() => import("@/sections/CryptoExpert").then((module) => module.CryptoExpert), { ssr: false });
 const Education = dynamic(() => import("@/sections/Education").then((module) => module.Education), { ssr: false });
-const Other = dynamic(() => import("@/sections/Other").then((module) => module.Other), { ssr: false });
 const Services = dynamic(() => import("@/sections/Services").then((module) => module.Services), { ssr: false });
 const TechDevelopment = dynamic(() => import("@/sections/TechDevelopment").then((module) => module.TechDevelopment), { ssr: false });
 const Websites = dynamic(() => import("@/sections/Websites").then((module) => module.Websites), { ssr: false });
@@ -25,7 +24,6 @@ const sectionComponents: Array<{ id: string; Component: ComponentType }> = [
   { id: "admin-support", Component: AdminSupport },
   { id: "tech-development", Component: TechDevelopment },
   { id: "writing", Component: Writing },
-  { id: "other", Component: Other },
   { id: "crypto-expert", Component: CryptoExpert },
   { id: "websites", Component: Websites },
   { id: "education", Component: Education },

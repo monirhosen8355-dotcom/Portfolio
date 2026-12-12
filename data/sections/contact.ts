@@ -7,7 +7,6 @@ export const contactData = {
     name: "Your name",
     email: "Email address",
     service: "Service",
-    budget: "Budget",
     message: "Project details",
   },
   servicePlaceholder: "Select a service",
@@ -17,7 +16,6 @@ export const contactData = {
     service: "Choose a service",
     message: "Please enter at least 10 characters",
   },
-  budgets: ["Let's discuss", "$500–$1k", "$1k–$3k", "$3k+"],
   services: [
     "Content creation and video editing",
     "E-commerce",

@@ -28,7 +28,6 @@ export function ThemeToggle() {
       aria-label={theme === "dark" ? navigationData.lightModeLabel : navigationData.darkModeLabel}
       aria-pressed={theme === "light"}
       onClick={toggle}
-      data-magnetic
     >
       <span className="theme-toggle-track" aria-hidden="true">
         <span />
